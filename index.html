@@ -33,24 +33,41 @@
   <p>Battery level and charging are recorded whenever Battery Trace is open. Battery health, cycle count, capacity and temperature come from the Analytics log that your iPhone or iPad writes every day. Share one with Battery Trace like this:</p>
   <section>
     <ol>
-      <li><strong>Turn on analytics sharing.</strong> Open Settings › Privacy &amp; Security › Analytics &amp; Improvements and turn on <em>Share iPhone Analytics</em> (<em>Share iPad Analytics</em> on iPad, <em>Share iPhone &amp; Watch Analytics</em> on an iPhone paired with Apple Watch). If it was off, the first log appears about a day later.</li>
-      <li><strong>Open the newest log.</strong> In the same place, tap <em>Analytics Data</em> (on iOS 27: <em>View Analytics Logs</em>, where this device’s logs are under <em>This Device</em>) and then the newest file whose name starts with <code>Analytics-</code>, for example <code>Analytics-2026-11-20-020012.ips.ca.synced</code>.</li>
-      <li><strong>Share it with Battery Trace.</strong> Tap the Share button and choose <em>Battery Trace</em>. It shows the health and cycle count it found. You can also choose <em>Save to Files</em> and then, in Battery Trace, tap <em>Import › Choose Log Files</em>.</li>
+      <li><strong>Turn on analytics sharing.</strong> Open Settings › Privacy &amp; Security › Analytics &amp; Improvements and turn on <em>Share iPhone Analytics</em> (<em>Share iPad Analytics</em> on iPad, <em>Share iPhone &amp; Watch Analytics</em> on an iPhone paired with Apple Watch). If it was off, the first log takes 24–48 hours to appear.</li>
+      <li><strong>Open the newest log.</strong> In the same place, tap <em>Analytics Data</em> (on iOS 27: <em>View Analytics Logs</em>, where this device’s logs are under <em>This Device</em>) and then the file whose name starts with <code>Analytics-</code> and has the latest date in its name, for example <code>Analytics-2026-11-20-020012.ips.ca.synced</code>. Pick by the date in the name, not by position, and choose the one without <code>.000</code>.</li>
+      <li><strong>Share it with Battery Trace.</strong> Tap the Share button and choose <em>Battery Trace</em>. It shows the health and cycle count it found. You can also choose <em>Save to Files</em> and then, in Battery Trace, tap <em>Import › Choose Log Files</em>. If <em>Battery Trace</em> isn’t in the row of apps, scroll the row to the end and tap <em>More</em>.</li>
       <li><strong>Open Battery Trace.</strong> Shared logs are added to your history the next time you open the app.</li>
     </ol>
   </section>
+  <p>Battery Trace also has a step-by-step guide with pictures for your device and system version: <em>Settings › Guide</em>, or <em>View Detailed Steps</em> on the Import page.</p>
   <p class="muted">On a Mac with a battery there is nothing to share: Battery Trace reads health, cycle count, capacity, temperature, power draw and time remaining automatically.</p>
+
+  <h2>Battery Findings</h2>
+  <p>Battery Findings explains what your logs show, by Battery Trace’s own rules: for example an unexpected shutdown, a temperature record, or what macOS itself reports about a Mac’s battery. Each finding has a level: <em>Note</em>, <em>Attention</em> or <em>Warning</em>. Open the list with the clipboard button on the Overview. When there is a new Attention or Warning, the Overview also shows a banner with <em>View Findings</em>. Everyone sees the findings from the latest logs. With Battery Trace Pro, the app also runs <em>Trend Checks</em> that compare each battery’s recent logs with its earlier ones to show slower changes over weeks; without Pro, a trend check that applies is shown as locked.</p>
+  <p class="muted"><strong>Not a diagnosis.</strong> These findings come from the system’s diagnostic data (Analytics logs, and on a Mac its battery readings) and Battery Trace’s own rules. They aren’t an official diagnosis. For battery service, repair or warranty, rely on Apple’s own diagnostics: contact Apple Support, or visit an Apple Store or an Apple Authorized Service Provider.</p>
+
+  <h2>Full logs (Pro)</h2>
+  <p>With Battery Trace Pro, Battery Trace keeps a complete copy of every Analytics log you import, exactly as the system wrote it. The copies are stored on your device and synced through your own iCloud. They include diagnostic information beyond the battery, such as app usage statistics, carrier and region. Open <em>Settings › Full Logs</em> to turn <em>Save Full Logs</em> on or off, see how much space the logs use, delete them by device or by date, or choose <em>Export Full Logs…</em> to save them as a zip file. Turning the switch off, or Pro ending, stops new logs being saved; the ones already saved are kept and can still be exported and deleted. Deleting full logs can’t be undone, and it also deletes them from your other synced devices. Export them first if you want a copy.</p>
+
+  <h2>Themes</h2>
+  <p>Classic Christmas is free. Frostlight, Gilded Velvet and Nordic Pines are part of Battery Trace Pro, each with a day face and a night face for the app and its widgets. Choose a theme in <em>Settings › Appearance</em>.</p>
 
   <h2>Frequently asked questions</h2>
 
   <h3>Why do I have to share the log myself?</h3>
-  <p>iOS and iPadOS don’t let apps read battery health, cycle count or capacity. The daily Analytics log is the only place this information is available to you, and only you can share it. Battery Trace reads the log on your device and keeps only the battery values; nothing is uploaded.</p>
+  <p>iOS and iPadOS don’t let apps read battery health, cycle count or capacity. The daily Analytics log is the only place this information is available to you, and only you can share it. Battery Trace reads the log on your device. Without Pro it keeps only the battery values; with Pro it can also keep the full log, on your devices and in your own iCloud. Nothing is sent to us.</p>
 
   <h3>There is no file starting with “Analytics-”</h3>
-  <p>Check that <em>Share iPhone Analytics</em> (or <em>Share iPad Analytics</em>) is on. After you turn it on, the first log takes about a day to appear, and then there is a new one about every day. Other files in that list don’t contain battery data. On iOS 27 the list shows only a few files per device: tap <em>Show All</em>, or tap the search button on the Analytics Logs page and type <code>Analytics-</code>. If Battery Trace says a log has no battery data, try the file from another day.</p>
+  <p>Check that <em>Share iPhone Analytics</em> (or <em>Share iPad Analytics</em>) is on. After you turn it on, the first log takes 24–48 hours to appear, and then there is a new one about every day. Other files in that list don’t contain battery data. On iOS 27 the list shows only a few files per device: tap <em>Show All</em>, or tap the search button on the Analytics Logs page and type <code>Analytics-</code>. If Battery Trace says a log has no battery data, try the file from another day.</p>
 
   <h3>How often should I share a log?</h3>
   <p>Battery health changes slowly, so once a week is plenty for a good chart; more often gives you more detail. In <em>Import</em>, turn on <em>Remind me to import a new log</em> to get a daily or weekly reminder. You can also share older logs to fill gaps; a log that was already imported is skipped.</p>
+
+  <h3>It says the file is too large for the share sheet</h3>
+  <p>The share sheet can check only smaller files. Choose <em>Save to Files</em> instead, then in Battery Trace tap <em>Import › Choose Log Files</em>; the Import page can read larger files.</p>
+
+  <h3>It says the log adds nothing to the trends</h3>
+  <p>The log was saved, but that day’s log has no new battery health values: it has the same data as the previous log, or only battery events. Share the next day’s log as usual.</p>
 
   <h3>Why is the health different from what my device shows?</h3>
   <p>When the log contains the maximum capacity the system reports, Battery Trace shows exactly that, at most 100% as Settings does. When it doesn’t, Battery Trace calculates an estimate from the full-charge capacity and the design capacity, and labels it as calculated. The estimate can differ by a few percent from the value in Settings. Tap ⓘ beside battery health or capacity in the app to see which log fields each number comes from and how it’s calculated.</p>
@@ -60,6 +77,7 @@
   <p>Everything above is free. Battery Trace Pro is a one-time purchase that adds:</p>
   <ul>
     <li><strong>iCloud sync</strong>: see the batteries of your iPhone, iPad and Mac in one place, and keep your history when you change devices.</li>
+    <li><strong>Full logs</strong>, <strong>trend checks</strong> in Battery Findings, and the <strong>Frostlight, Gilded Velvet and Nordic Pines</strong> themes.</li>
     <li><strong>Automatic recording on iPhone and iPad</strong>: Background App Refresh records the battery level a few times a day, and Shortcuts automations record exactly when you plug in, unplug or reach a battery level.</li>
     <li><strong>Automatic recording on Mac</strong>: a menu bar item keeps recording after you close the window, and Battery Trace can open at login.</li>
   </ul>
@@ -91,7 +109,7 @@
   <p>Syncing needs Battery Trace Pro, the same Apple Account signed in to iCloud on each device, and iCloud allowed for Battery Trace. Battery Trace shows the iCloud status in Settings. New data can take a few minutes to appear on your other devices, longer after a reinstall.</p>
 
   <h3>How do I export or delete my data?</h3>
-  <p>To export, open <em>Settings › Data › Prepare CSV Export</em> and share the CSV files. Deleting Battery Trace removes its data from that device. If you use iCloud sync, also remove Battery Trace’s data in your iCloud storage settings (in Settings, tap your name, then iCloud). See the <a href="privacy.html">Privacy Policy</a>.</p>
+  <p>To export, open <em>Settings › Data › Prepare CSV Export</em> and share the CSV files. Deleting Battery Trace removes its data from that device. To export full logs, open <em>Settings › Full Logs</em> and choose <em>Export Full Logs…</em>. If you use iCloud sync, also remove Battery Trace’s data in your iCloud storage settings (in Settings, tap your name, then iCloud); this also deletes the full logs on your syncing devices, so export them first. See the <a href="privacy.html">Privacy Policy</a>.</p>
 
   <footer>© 2026 Fan Tian · <a href="privacy.html">Privacy Policy</a></footer>
 </main>
